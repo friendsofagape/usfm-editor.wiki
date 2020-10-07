@@ -1,4 +1,4 @@
-## USFM Editor MVP High-Level Design
+# USFM Editor MVP High-Level Design
 
 _Prepared by Albeit Technology LLC, for unfoldingWord_
 
