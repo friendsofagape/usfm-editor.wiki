@@ -1,4 +1,4 @@
-# USFM Editor MVP High-Level Design
+## USFM Editor MVP High-Level Design
 
 _Prepared by Albeit Technology LLC, for unfoldingWord_
 
@@ -65,16 +65,16 @@ Test cases should be created for the following purposes:
 
 ## Navigation
 
-## Whole-book USFM
+### Whole-book USFM
 The editor should not depend on the application to split USFM documents into chapters. The editor API should deal in whole book USFM documents.
 
-## Chapter selection
+### Chapter selection
 ##### Chapter paging
 A pagination component will wrap the basic editor and present only one chapter at a time for editing. Selection of the active chapter should be allowed programmatically.
 ##### GUI
 A GUI is also required for chapter selection, and will fire commands at the chapter paging component. This selector will typically be shown in the toolbar. However, this selector UI must be programmatically hideable for use in applications (such as Autographa) which provide their own chapter selection UI.
 
-## Verse navigation events
+### Verse navigation events
 To allow for syncing with other application panels, the editor must publish _cursor-entered-verse_ events and accept _go-to-verse-number_ commands.
 
 ## Toolbar
