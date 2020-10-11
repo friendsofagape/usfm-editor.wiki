@@ -2,11 +2,15 @@
 
 _Prepared by Albeit Technology LLC, for unfoldingWord_
 
-_Updated 2020-10-7_
+_Updated 2020-10-11_
 
 This document describes the software changes needed to improve the [USFM Editor component](https://github.com/friendsofagape/usfm-editor) from its current (0.6.0) release to _minimum viable product_ (MVP). In the MVP, the component will meet the requirements for use in its flagship consumer, the [Autographa](https://autographa.org/) Bible translation application.
 
+***
+
 # MVP Phase 1 (0.7)
+
+_Released as [0.7.0-SNAPSHOT.1](https://github.com/friendsofagape/usfm-editor/releases/tag/0.7.0-SNAPSHOT.1)_
 
 ## Component design
 
@@ -60,6 +64,7 @@ Test cases should be created for the following purposes:
 - Demonstrate that text is preserved in input/output
 - Demonstrate that tags, including unsupported tags, are preserved in input/output, but not necessarily stable in structure
 
+***
 
 # MVP Phase 2 (0.8)
 
@@ -117,3 +122,13 @@ To prevent large formatting mistakes, selection of scripture text will be constr
 ## Extensibility
 
 Character format tags should be defined in an extensible way so new tags can be added without modifying editor logic. The table will likely be implemented as JSON containing USFM tag id, HTML rendering, CSS rules, and possibly special implementation functions for each tag.
+
+## Developer support
+
+#### Documentation
+
+Usage documentation should be expanded to include per-component Styleguidist pages or similar.
+
+#### Code style
+
+Code style rules should be specified in a configuration file for ESLint or similar. Consider adding a linter to the commit checks on GitHub Actions.
