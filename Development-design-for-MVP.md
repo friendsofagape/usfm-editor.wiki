@@ -123,6 +123,17 @@ To prevent large formatting mistakes, selection of scripture text will be constr
 
 Character format tags should be defined in an extensible way so new tags can be added without modifying editor logic. The table will likely be implemented as JSON containing USFM tag id, HTML rendering, CSS rules, and possibly special implementation functions for each tag.
 
+## Versions and compatibility
+
+At time of release, the editor should be current with the following:
+
+#### Slate
+The [Slate library](https://www.npmjs.com/package/slate) should be updated to the current version in the Slate v0.50+ (a.k.a. 0.5x) architecture. The architecture is not expected to change from 0.50+ soon, but if and when that happens, [migrating](https://docs.slatejs.org/concepts/xx-migrating) will be a significant task and is beyond the scope of this work.
+
+#### Browsers
+
+The editor should function under current versions of Chrome, Safari, and Firefox.
+
 ## Developer support
 
 #### Documentation
