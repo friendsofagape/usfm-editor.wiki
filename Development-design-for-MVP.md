@@ -2,8 +2,6 @@
 
 _Prepared by Albeit Technology LLC, for unfoldingWord_
 
-_Updated 2020-10-11_
-
 This document describes the software changes needed to improve the [USFM Editor component](https://github.com/friendsofagape/usfm-editor) from its current (0.6.0) release to _minimum viable product_ (MVP). In the MVP, the component will meet the requirements for use in its flagship consumer, the [Autographa](https://autographa.org/) Bible translation application.
 
 ***
