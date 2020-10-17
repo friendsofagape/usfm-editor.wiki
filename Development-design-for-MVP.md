@@ -86,6 +86,28 @@ A toolbar fixed at the top of the screen will be added to support user commands.
 
 The styling commands available on the toolbar should be separate from other implementation details, and each record should specify the icon, text, and action(s) to call on the basic editor.
 
+## Fixed size and content scrolling
+
+Since the component is expected to be displayed at a fixed size in applications such as Autographa, the document panel should scroll scripture content within the editor. This capability should be implemented as a higher-level component, rather than by the basic editor.
+
+## Text selection
+
+To prevent large formatting mistakes, selection of scripture text will be constrained from crossing verse boundaries.
+
+## Developer support
+
+#### Documentation
+
+Usage documentation should be expanded to include per-component Styleguidist pages or similar.
+
+#### Code style
+
+Code style rules should be specified in a configuration file for ESLint or similar. Consider adding a linter to the commit checks on GitHub Actions.
+
+***
+
+# MVP Phase 3 (0.9)
+
 ## Footnotes and cross references
 
 [Footnotes](https://ubsicap.github.io/usfm/notes_basic/fnotes.html) and [cross references](https://ubsicap.github.io/usfm/notes_basic/xrefs.html) (collectively called &quot;notes&quot; here) must be supported. Tool buttons will create these elements. If scripture text is selected at the time of creation, the quoted text should be added to the new \fq or \xq tag within the new note. When a note is inserted, or when its &quot;caller&quot; character is subsequently clicked, a note editor box will be brought into focus (either by scrolling to the element, or, preferably, causing it to peek into view) to edit the note contents.
@@ -109,14 +131,6 @@ The list of supported formatting tags will be expanded to include the following 
 3. Name of Deity (\nd ..\nd\*)
 4. Words of Jesus (\wj .. \wj\*)
 
-## Fixed size and content scrolling
-
-Since the component is expected to be displayed at a fixed size in applications such as Autographa, the document panel should scroll scripture content within the editor. This capability should be implemented as a higher-level component, rather than by the basic editor.
-
-## Text selection
-
-To prevent large formatting mistakes, selection of scripture text will be constrained from crossing verse boundaries.
-
 ## Extensibility
 
 Character format tags should be defined in an extensible way so new tags can be added without modifying editor logic. The table will likely be implemented as JSON containing USFM tag id, HTML rendering, CSS rules, and possibly special implementation functions for each tag.
@@ -132,12 +146,3 @@ The [Slate library](https://www.npmjs.com/package/slate) should be updated to th
 
 The editor should function under current versions of Chrome, Safari, and Firefox.
 
-## Developer support
-
-#### Documentation
-
-Usage documentation should be expanded to include per-component Styleguidist pages or similar.
-
-#### Code style
-
-Code style rules should be specified in a configuration file for ESLint or similar. Consider adding a linter to the commit checks on GitHub Actions.
