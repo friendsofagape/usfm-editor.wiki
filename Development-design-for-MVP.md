@@ -75,7 +75,7 @@ The editor should not depend on the application to split USFM documents into cha
 ##### ➖ Chapter paging
 A pagination component will wrap the basic editor and present only one chapter at a time for editing. Selection of the active chapter should be allowed programmatically.
 ##### ➖ GUI
-A GUI is also required for chapter selection, and will fire commands at the chapter paging component. This selector will typically be shown in the toolbar. However, this selector UI must be programmatically hideable for use in applications (such as Autographa) which provide their own chapter selection UI.
+A GUI is also required for chapter selection, and will fire commands at the chapter paging component. This selector will typically be shown above the editor, like another toolbar. However, this selector UI must be programmatically hideable for use in applications (such as Autographa) which provide their own chapter selection UI.
 
 ### ✔️ Verse navigation events
 To allow for syncing with other application panels, the editor must publish _cursor-entered-verse_ events and accept _go-to-verse-number_ commands.
@@ -84,7 +84,7 @@ To allow for syncing with other application panels, the editor must publish _cur
 
 A toolbar fixed at the top of the screen will be added to support user commands. Text formatting buttons (currently in a hovering context menu) will appear here. The toolbar will fire commands to the basic editor component.
 
-The styling commands available on the toolbar should be separate from other implementation details, and each record should specify the icon, text, and action(s) to call on the basic editor.
+The styling commands available on the toolbar should be separate from other implementation details, such as in a separate file of toolbutton definitions. Each toolbutton definition record should specify the icon, text, and action(s) to call on the basic editor.
 
 ## ➖ Fixed size and content scrolling
 
