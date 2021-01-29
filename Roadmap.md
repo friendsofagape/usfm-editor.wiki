@@ -19,7 +19,7 @@ usfm-editor is currently in beta release, with several improvements planned.
   - [ ] Fixed size and content scrolling
   - [x] Text selection limits
   - [ ] Navigation
-    - [ ] Whole-book USFM
+    - [x] Whole-book USFM
     - [ ] Chapter selection
     - [x] Verse navigation events
 - [ ] Milestone 0.9 (see [Design for MVP phase 3](https://github.com/friendsofagape/usfm-editor/wiki/Development-design-for-MVP#mvp-phase-3-09))
