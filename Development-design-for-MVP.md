@@ -68,11 +68,11 @@ Test cases should be created for the following purposes:
 
 ## ➖ Navigation
 
-### ➖ Whole-book USFM
+### ✔️ Whole-book USFM
 The editor should not depend on the application to split USFM documents into chapters. The editor API should deal in whole book USFM documents.
 
 ### ➖ Chapter selection
-##### ➖ Chapter paging
+##### ✔️ Chapter paging
 A pagination component will wrap the basic editor and present only one chapter at a time for editing. Selection of the active chapter should be allowed programmatically.
 ##### ➖ GUI
 A GUI is also required for chapter selection, and will fire commands at the chapter paging component. This selector will typically be shown above the editor, like another toolbar. However, this selector UI must be programmatically hideable for use in applications (such as Autographa) which provide their own chapter selection UI.
