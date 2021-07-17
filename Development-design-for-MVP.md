@@ -66,27 +66,27 @@ Test cases should be created for the following purposes:
 
 # MVP Phase 2 (0.8)
 
-## ➖ Navigation
+## ✔️ Navigation
 
 ### ✔️ Whole-book USFM
 The editor should not depend on the application to split USFM documents into chapters. The editor API should deal in whole book USFM documents.
 
-### ➖ Chapter selection
+### ✔️ Chapter selection
 ##### ✔️ Chapter paging
 A pagination component will wrap the basic editor and present only one chapter at a time for editing. Selection of the active chapter should be allowed programmatically.
-##### ➖ GUI
+##### ✔️ GUI
 A GUI is also required for chapter selection, and will fire commands at the chapter paging component. This selector will typically be shown above the editor, like another toolbar. However, this selector UI must be programmatically hideable for use in applications (such as Autographa) which provide their own chapter selection UI.
 
 ### ✔️ Verse navigation events
 To allow for syncing with other application panels, the editor must publish _cursor-entered-verse_ events and accept _go-to-verse-number_ commands.
 
-## ➖ Toolbar
+## ✔️ Toolbar
 
 A toolbar fixed at the top of the screen will be added to support user commands. Text formatting buttons (currently in a hovering context menu) will appear here. The toolbar will fire commands to the basic editor component.
 
 The styling commands available on the toolbar should be separate from other implementation details, such as in a separate file of toolbutton definitions. Each toolbutton definition record should specify the icon, text, and action(s) to call on the basic editor.
 
-## ➖ Fixed size and content scrolling
+## ✔️ Fixed size and content scrolling
 
 Since the component is expected to be displayed at a fixed size in applications such as Autographa, the document panel should scroll scripture content within the editor. This capability should be implemented as a higher-level component, rather than by the basic editor.
 
@@ -94,9 +94,9 @@ Since the component is expected to be displayed at a fixed size in applications 
 
 To prevent large formatting mistakes, selection of scripture text will be constrained from crossing verse boundaries.
 
-## ➖ Developer support
+## ✔️ Developer support
 
-#### ➖ Documentation
+#### ✔️ Documentation
 
 Usage documentation should be expanded to include per-component Styleguidist pages or similar.
 
@@ -104,11 +104,13 @@ Usage documentation should be expanded to include per-component Styleguidist pag
 
 Code style rules should be specified in a configuration file for ESLint or similar. Consider adding a linter to the commit checks on GitHub Actions.
 
-***
 
-# MVP Phase 3 (0.9)
 
-## ➖ Footnotes and cross references
+# ❌ ~~MVP Phase 3 (0.9)~~
+
+_Plans are changing, stay tuned...._
+
+## ❌ Footnotes and cross references
 
 [Footnotes](https://ubsicap.github.io/usfm/notes_basic/fnotes.html) and [cross references](https://ubsicap.github.io/usfm/notes_basic/xrefs.html) (collectively called &quot;notes&quot; here) must be supported. Tool buttons will create these elements. If scripture text is selected at the time of creation, the quoted text should be added to the new \fq or \xq tag within the new note. When a note is inserted, or when its &quot;caller&quot; character is subsequently clicked, a note editor box will be brought into focus (either by scrolling to the element, or, preferably, causing it to peek into view) to edit the note contents.
 
@@ -122,7 +124,7 @@ The following tags must be supported while in the note editor:
 6. Cross ref text (\xt)
 7. Cross ref quotation (\xq)
 
-## ➖ New USFM tags
+## ❌ New USFM tags
 
 The list of supported formatting tags will be expanded to include the following [poetry](https://ubsicap.github.io/usfm/poetry) and [special text](https://ubsicap.github.io/usfm/characters/index.html#special-text) styles:
 
@@ -131,18 +133,17 @@ The list of supported formatting tags will be expanded to include the following 
 3. Name of Deity (\nd ..\nd\*)
 4. Words of Jesus (\wj .. \wj\*)
 
-## ➖ Extensibility
+## ❌ Extensibility
 
 Character format tags should be defined in an extensible way so new tags can be added without modifying editor logic. The table will likely be implemented as JSON containing USFM tag id, HTML rendering, CSS rules, and possibly special implementation functions for each tag.
 
-## ➖ Versions and compatibility
+## ❌ Versions and compatibility
 
 At time of release, the editor should be current with the following:
 
-#### ➖ Slate
+#### ❌ Slate
 The [Slate library](https://www.npmjs.com/package/slate) should be updated to the current version in the Slate v0.50+ (a.k.a. 0.5x) architecture. The architecture is not expected to change from 0.50+ soon, but if and when that happens, [migrating](https://docs.slatejs.org/concepts/xx-migrating) will be a significant task and is beyond the scope of this work.
 
-#### ➖ Browsers
+#### ❌ Browsers
 
 The editor should function under current versions of Chrome, Safari, and Firefox.
-
